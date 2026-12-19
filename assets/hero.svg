@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 320" width="100%" height="100%" role="img" aria-label="Nuitka Studio Banner">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 320" width="1000" height="320" role="img" aria-label="Nuitka Studio Banner">
   <defs>
     <linearGradient id="ns-bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#070B14"/>
@@ -16,27 +16,27 @@
     <linearGradient id="ns-border" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#00D4FF" stop-opacity="0.75"/>
       <stop offset="50%" stop-color="#1E293B" stop-opacity="0.6"/>
-      <stop offset="100%" stop-color="#FFD43B" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#FFD43B" stop-opacity="0.7"/>
     </linearGradient>
 
     <linearGradient id="ns-icon-bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#121E36"/>
+      <stop offset="0%" stop-color="#111C33"/>
       <stop offset="100%" stop-color="#060A13"/>
     </linearGradient>
 
     <linearGradient id="ns-icon-bd" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#6CE7FF"/>
-      <stop offset="100%" stop-color="#00A8CC"/>
+      <stop offset="0%" stop-color="#FFE066"/>
+      <stop offset="100%" stop-color="#E5A900"/>
     </linearGradient>
 
     <linearGradient id="ns-emb-a" x1="0%" y1="100%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#7EE8FF"/>
+      <stop offset="0%" stop-color="#5CEBFF"/>
       <stop offset="100%" stop-color="#00D4FF"/>
     </linearGradient>
 
     <linearGradient id="ns-emb-b" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#FFE066"/>
-      <stop offset="100%" stop-color="#F5B800"/>
+      <stop offset="100%" stop-color="#EAB308"/>
     </linearGradient>
 
     <linearGradient id="ns-title-grad" x1="0%" y1="0%" x2="200%" y2="0%">
@@ -56,7 +56,7 @@
     </radialGradient>
 
     <radialGradient id="ns-glow-gold" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#FFD43B" stop-opacity="0.18"/>
+      <stop offset="0%" stop-color="#FFD43B" stop-opacity="0.20"/>
       <stop offset="100%" stop-color="#FFD43B" stop-opacity="0"/>
     </radialGradient>
 
@@ -67,24 +67,9 @@
     <clipPath id="ns-clip">
       <rect x="0" y="0" width="1000" height="320" rx="20" ry="20"/>
     </clipPath>
-
-    <style>
-      .ns-float-1 { animation: nsFloatA 6s ease-in-out infinite; }
-      .ns-float-2 { animation: nsFloatB 7.5s ease-in-out infinite; }
-      .ns-pulse { animation: nsPulse 3.6s ease-in-out infinite; }
-      .ns-spin-slow { transform-origin: 138px 160px; animation: nsSpin 22s linear infinite; }
-      .ns-title { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif; font-weight: 800; letter-spacing: 2px; }
-      .ns-sub { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif; font-weight: 500; }
-      .ns-mono { font-family: 'Consolas', 'Cascadia Code', ui-monospace, monospace; font-weight: 700; letter-spacing: 0.7px; }
-      @keyframes nsFloatA { 0%, 100% { transform: translateY(0px); opacity: 0.45; } 50% { transform: translateY(-9px); opacity: 0.9; } }
-      @keyframes nsFloatB { 0%, 100% { transform: translateY(0px); opacity: 0.35; } 50% { transform: translateY(10px); opacity: 0.85; } }
-      @keyframes nsPulse { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
-      @keyframes nsSpin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
-    </style>
   </defs>
 
   <g clip-path="url(#ns-clip)">
-    <!-- Base & Tech Grid -->
     <rect x="0" y="0" width="1000" height="320" fill="url(#ns-bg)"/>
     <rect x="0" y="0" width="1000" height="320" fill="url(#ns-grid)"/>
 
@@ -99,79 +84,88 @@
     </circle>
 
     <!-- Floating Geometric Particles -->
-    <rect class="ns-float-1" x="905" y="64" width="10" height="10" rx="2" fill="#00D4FF" fill-opacity="0.35" stroke="#00D4FF" stroke-opacity="0.8" stroke-width="1" transform="rotate(45 910 69)"/>
-    <rect class="ns-float-2" x="858" y="254" width="8" height="8" rx="1.5" fill="#FFD43B" fill-opacity="0.35" stroke="#FFD43B" stroke-opacity="0.8" stroke-width="1" transform="rotate(45 862 258)"/>
-    <rect class="ns-float-1" x="315" y="42" width="7" height="7" rx="1.5" fill="#FFD43B" fill-opacity="0.28" stroke="#FFD43B" stroke-opacity="0.65" stroke-width="1" transform="rotate(45 318 45)"/>
-    <rect class="ns-float-2" x="642" y="268" width="9" height="9" rx="2" fill="#00D4FF" fill-opacity="0.25" stroke="#00D4FF" stroke-opacity="0.7" stroke-width="1" transform="rotate(45 646 272)"/>
-    <circle cx="944" cy="148" r="2.2" fill="#00D4FF" class="ns-pulse"/>
-    <circle cx="242" cy="72" r="2" fill="#FFD43B" class="ns-pulse"/>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,0;0,-9;0,0" dur="6s" repeatCount="indefinite"/>
+      <rect x="905" y="64" width="10" height="10" rx="2" fill="#00D4FF" fill-opacity="0.35" stroke="#00D4FF" stroke-opacity="0.8" stroke-width="1" transform="rotate(45 910 69)"/>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,0;0,10;0,0" dur="7.5s" repeatCount="indefinite"/>
+      <rect x="858" y="254" width="8" height="8" rx="1.5" fill="#FFD43B" fill-opacity="0.35" stroke="#FFD43B" stroke-opacity="0.8" stroke-width="1" transform="rotate(45 862 258)"/>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,0;0,-7;0,0" dur="5.8s" repeatCount="indefinite"/>
+      <rect x="315" y="42" width="7" height="7" rx="1.5" fill="#FFD43B" fill-opacity="0.28" stroke="#FFD43B" stroke-opacity="0.65" stroke-width="1" transform="rotate(45 318 45)"/>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,0;0,8;0,0" dur="6.8s" repeatCount="indefinite"/>
+      <rect x="642" y="268" width="9" height="9" rx="2" fill="#00D4FF" fill-opacity="0.25" stroke="#00D4FF" stroke-opacity="0.7" stroke-width="1" transform="rotate(45 646 272)"/>
+    </g>
+    <circle cx="944" cy="148" r="2.2" fill="#00D4FF">
+      <animate attributeName="opacity" values="0.35;1;0.35" dur="3.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="242" cy="72" r="2" fill="#FFD43B">
+      <animate attributeName="opacity" values="0.3;0.95;0.3" dur="4.1s" repeatCount="indefinite"/>
+    </circle>
 
     <!-- Top Laser Bar -->
     <rect x="0" y="0" width="1000" height="3.5" fill="url(#ns-top-bar)"/>
 
-    <!-- Left Rotating Subtle Orbital Ring -->
-    <circle class="ns-spin-slow" cx="138" cy="160" r="88" fill="none" stroke="#00D4FF" stroke-opacity="0.22" stroke-width="1.2" stroke-dasharray="10 14 4 14"/>
+    <!-- Left Rotating Orbital Ring -->
+    <circle cx="138" cy="160" r="88" fill="none" stroke="#FFD43B" stroke-opacity="0.22" stroke-width="1.2" stroke-dasharray="10 14 4 14">
+      <animateTransform attributeName="transform" type="rotate" from="0 138 160" to="360 138 160" dur="22s" repeatCount="indefinite"/>
+    </circle>
 
-    <!-- Emblem Frame -->
+    <!-- Exact App Icon Frame -->
     <g transform="translate(74, 96)">
-      <rect x="-4" y="-4" width="136" height="136" rx="34" fill="#00D4FF" fill-opacity="0.10" class="ns-pulse"/>
-      <rect x="0" y="0" width="128" height="128" rx="30" fill="url(#ns-icon-bg)" stroke="url(#ns-icon-bd)" stroke-width="4.5"/>
+      <rect x="-4" y="-4" width="136" height="136" rx="34" fill="#FFD43B" fill-opacity="0.10">
+        <animate attributeName="fill-opacity" values="0.06;0.16;0.06" dur="3.6s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="0" y="0" width="128" height="128" rx="31" fill="url(#ns-icon-bg)" stroke="url(#ns-icon-bd)" stroke-width="6"/>
       <circle cx="64" cy="60" r="46" fill="url(#ns-glow-cyan)"/>
 
-      <!-- Interlocking Split-Diamond Emblem (centered at 64,64) -->
-      <g transform="translate(64, 64) scale(1.48)">
-        <!-- Half A (Cyan) -->
-        <polygon points="-24.1,-4.4 0,28.5 17.8,10.7 10.2,3.1 0,13.4 -16.6,-3.2" fill="url(#ns-emb-a)"/>
-        <!-- Half B (Python Gold) -->
-        <polygon points="24.1,4.4 0,-28.5 -17.8,-10.7 -10.2,-3.1 0,-13.4 16.6,3.2" fill="url(#ns-emb-b)"/>
-        <!-- Core White Diamond -->
-        <polygon points="0,-6.6 6.6,0 0,6.6 -6.6,0" fill="#F8FAFC"/>
+      <!-- Exact Upright Split-Diamond Emblem -->
+      <g transform="translate(64, 64) scale(1.42)">
+        <polygon points="-30.5,-5.5 0,-36 22.5,-13.5 13,-4 0,-17 -21,4" fill="url(#ns-emb-a)"/>
+        <polygon points="30.5,5.5 0,36 -22.5,13.5 -13,4 0,17 21,-4" fill="url(#ns-emb-b)"/>
+        <polygon points="0,-8.4 8.4,0 0,8.4 -8.4,0" fill="#F8FAFC"/>
       </g>
     </g>
 
     <!-- Right Content Block -->
     <g transform="translate(248, 0)">
-      <!-- Eyebrow Label -->
-      <text class="ns-mono" x="2" y="96" font-size="11.5" fill="#00D4FF">WINDOWS DESKTOP COMPILER STUDIO</text>
+      <text x="2" y="96" font-family="Consolas, 'Cascadia Code', ui-monospace, monospace" font-size="11.5" font-weight="700" letter-spacing="0.7" fill="#00D4FF">WINDOWS DESKTOP COMPILER STUDIO</text>
+      <text x="0" y="150" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="50" font-weight="800" letter-spacing="2" fill="url(#ns-title-grad)">NUITKA STUDIO</text>
+      <text x="2" y="185" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="19.5" font-weight="500" fill="#CBD5E1">Python to Native Windows Executable Compiler</text>
+      <text x="2" y="213" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#64748B">Automated dependencies  •  Hardened output  •  Icon Studio  •  Library Manager</text>
 
-      <!-- Main Title -->
-      <text class="ns-title" x="0" y="150" font-size="50" fill="url(#ns-title-grad)">NUITKA STUDIO</text>
-
-      <!-- Tagline -->
-      <text class="ns-sub" x="2" y="185" font-size="19.5" fill="#CBD5E1">Python to Native Windows Executable Compiler</text>
-
-      <!-- Descriptor -->
-      <text class="ns-sub" x="2" y="213" font-size="13.5" fill="#64748B">Automated dependencies  •  Hardened output  •  Icon Studio  •  Library Manager</text>
-
-      <!-- Feature Pills (No version numbers!) -->
+      <!-- Feature Pills -->
       <g transform="translate(0, 238)">
         <g transform="translate(0, 0)">
           <rect x="0" y="0" width="154" height="30" rx="15" fill="#00D4FF" fill-opacity="0.11" stroke="#00D4FF" stroke-opacity="0.45" stroke-width="1"/>
           <circle cx="15" cy="15" r="3.2" fill="#00D4FF"/>
-          <text class="ns-mono" x="27" y="19" font-size="10.2" fill="#E2E8F0">NATIVE C BUILD</text>
+          <text x="27" y="19" font-family="Consolas, 'Cascadia Code', ui-monospace, monospace" font-size="10.2" font-weight="700" letter-spacing="0.6" fill="#E2E8F0">NATIVE C BUILD</text>
         </g>
 
         <g transform="translate(166, 0)">
           <rect x="0" y="0" width="154" height="30" rx="15" fill="#FFD43B" fill-opacity="0.10" stroke="#FFD43B" stroke-opacity="0.42" stroke-width="1"/>
           <circle cx="15" cy="15" r="3.2" fill="#FFD43B"/>
-          <text class="ns-mono" x="27" y="19" font-size="10.2" fill="#E2E8F0">OFFLINE-READY</text>
+          <text x="27" y="19" font-family="Consolas, 'Cascadia Code', ui-monospace, monospace" font-size="10.2" font-weight="700" letter-spacing="0.6" fill="#E2E8F0">OFFLINE-READY</text>
         </g>
 
         <g transform="translate(332, 0)">
           <rect x="0" y="0" width="166" height="30" rx="15" fill="#F43F5E" fill-opacity="0.11" stroke="#F43F5E" stroke-opacity="0.45" stroke-width="1"/>
           <circle cx="15" cy="15" r="3.2" fill="#F43F5E"/>
-          <text class="ns-mono" x="27" y="19" font-size="10.2" fill="#E2E8F0">ANTI-RE SHIELD</text>
+          <text x="27" y="19" font-family="Consolas, 'Cascadia Code', ui-monospace, monospace" font-size="10.2" font-weight="700" letter-spacing="0.6" fill="#E2E8F0">ANTI-RE SHIELD</text>
         </g>
 
         <g transform="translate(510, 0)">
           <rect x="0" y="0" width="160" height="30" rx="15" fill="#10B981" fill-opacity="0.11" stroke="#10B981" stroke-opacity="0.45" stroke-width="1"/>
           <circle cx="15" cy="15" r="3.2" fill="#10B981"/>
-          <text class="ns-mono" x="27" y="19" font-size="10.2" fill="#E2E8F0">EN / FA FLUENT</text>
+          <text x="27" y="19" font-family="Consolas, 'Cascadia Code', ui-monospace, monospace" font-size="10.2" font-weight="700" letter-spacing="0.6" fill="#E2E8F0">EN / FA FLUENT</text>
         </g>
       </g>
     </g>
   </g>
 
-  <!-- Crisp Outer Border -->
   <rect x="0.75" y="0.75" width="998.5" height="318.5" rx="20" ry="20" fill="none" stroke="url(#ns-border)" stroke-width="1.5"/>
 </svg>
