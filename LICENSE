@@ -1,0 +1,41 @@
+Nuitka Studio — End User License Agreement (EULA)
+Copyright (c) 2026 Hermis Khodadad. All rights reserved.
+
+This repository hosts documentation, release announcements, and official
+compiled binary installers for Nuitka Studio. The source code of Nuitka
+Studio is proprietary and is NOT open source.
+
+1. Grant of License
+   You are granted a limited, non-exclusive, non-transferable, revocable
+   license to download, install, and run official unmodified compiled
+   releases of Nuitka Studio on Windows systems for personal, educational,
+   or commercial purposes.
+
+2. Ownership of Your Build Outputs
+   You retain 100% ownership and full rights over any executables, modules,
+   libraries, icons, installers, or other artifacts you generate using
+   Nuitka Studio. This license places no restrictions on how you license,
+   distribute, or monetize your own compiled software.
+
+3. Restrictions
+   Except as expressly permitted by applicable law, you may NOT:
+   - Reverse engineer, decompile, disassemble, or attempt to extract the
+     source code or internal assets of Nuitka Studio.
+   - Modify, repackage, mirror, sublicense, sell, or redistribute modified
+     builds or unofficial installers of Nuitka Studio.
+   - Remove or alter any copyright, trademark, or proprietary notices.
+
+4. Third-Party Components
+   Official distributions may interact with or bundle third-party tools and
+   runtime components (such as Python, Nuitka, MinGW64/GCC, and UI libraries)
+   which remain governed by their respective upstream licenses.
+
+5. Disclaimer of Warranty & Limitation of Liability
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+   OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL
+   THE AUTHOR OR COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+   LIABILITY ARISING FROM THE USE OF OR INABILITY TO USE THE SOFTWARE.
+
+Official Source & Releases:
+https://github.com/hermiskhodadad/Nuitka-Studio
